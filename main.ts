@@ -1,3 +1,19 @@
+// Sunpatch Garden — entrypoint for the make.fun gardening bounty.
+//
+// This file is the hand-in step, not the game itself: the game lives in
+// game/ as plain static files (game/index.html plus its ES modules, no
+// libraries, no network), and this script copies game/ and screenshots/
+// into the output directory and writes dossier.json there, the summary
+// the judge reads, using the vendored make.fun library.
+//
+// The game itself is a slow, cozy garden sim: pick a seed packet, plant
+// it in a bed, water it through its growth stages, harvest before it
+// wilts, sell the crop for coins, and keep the beds going as the seasons
+// turn from spring to autumn. One in-game day lasts 20 seconds.
+//
+// Run it locally with `node serve.ts` and open http://localhost:8080,
+// or build the hand-in output with MAKEFUN_OUTPUT_DIR=out node main.ts.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
